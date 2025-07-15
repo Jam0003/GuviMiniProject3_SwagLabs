@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <parameter name="url" value="https://www.demoblaze.com/"/>
+  <listeners>
+    <listener class-name="Utils01.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="EdgeTest(failed)">
+    <classes>
+      <class name="Test04.TC003_CartFunctionalityTests">
+        <methods>
+          <include name="closeReport"/>
+          <include name="setup"/>
+          <include name="closeBrowser"/>
+          <include name="testDetails"/>
+          <include name="createReport"/>
+          <include name="CartFunctionalityTest" invocation-numbers="2 4"/>
+          <include name="launchingBrowserandLoadingURL"/>
+        </methods>
+      </class> <!-- Test04.TC003_CartFunctionalityTests -->
+    </classes>
+  </test> <!-- EdgeTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
