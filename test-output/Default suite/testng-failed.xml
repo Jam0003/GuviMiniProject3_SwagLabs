@@ -3,14 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Test04.TC006_PlaceOrderFunctionality">
+      <class name="Test04.TC005_ProductCategoryFunctions">
         <methods>
+          <include name="closeReport"/>
           <include name="setup"/>
-          <include name="PlaceOrderDDTTest"/>
+          <include name="ProductCategoryDDTTest"/>
           <include name="closeBrowser"/>
+          <include name="testDetails"/>
+          <include name="createReport"/>
           <include name="launchingBrowserandLoadingURL"/>
         </methods>
-      </class> <!-- Test04.TC006_PlaceOrderFunctionality -->
+      </class> <!-- Test04.TC005_ProductCategoryFunctions -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

@@ -25,10 +25,10 @@ public class ProjectSpecificationMethods extends UtilsClass {
 		
 		// Set physical path
 		ExtentSparkReporter reporter = new ExtentSparkReporter(
-				"C:\\Users\\hry98\\eclipse-workspace\\GuviMiniProject1_DemoShop\\src\\test\\resources\\Test Report3\\Demoblaze_TestReport3.html");
+				"C:\\Users\\hry98\\eclipse-workspace\\GuviMiniProject3_Swag Labs\\src\\test\\resources\\Test Report3\\SwagLabs_TestReport3.html");
 
 		// optional report name
-		reporter.config().setReportName("Demoblaze Test Report");
+		reporter.config().setReportName("SwagLabs Test Report");
 		
 		
 

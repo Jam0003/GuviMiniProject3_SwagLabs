@@ -6,25 +6,32 @@
 		<listener class-name="Utils01.Listeners"></listener>
 	</listeners>
 
-	<parameter name="browser" value="chrome"></parameter>
-	<parameter name="url" value="https://www.demoblaze.com/"></parameter>
-
-
-	<test thread-count="5" name="chrome">
+	<test name="Chrome Tests" thread-count="5">
+		<parameter name="browser" value="chrome"></parameter>
+		<parameter name="url" value="https://www.saucedemo.com/"></parameter>
+		
 		<classes>
-
- 
-         <class name="Test04.TC001_ValidateSignup"/>
-          <class name="Test04.TC002_ValidateLogin"/>
-           <class name="Test04.TC003_CartFunctionalityTests"/>
-            <class name="Test04.TC004_PlaceOrderFunctionality"/>
-             <class name="Test04.TC005_ProductCategoryFunctions"/>
-              <class name="Test04.TC006_LogoutTest"/>
-               <class name="Test04.TC007_UiUxTests"/>
-
-
+			<class name="Test04.TC001_ValidateLogin"/>
+			<class name="Test04.TC002_CartFunctionalityTest"/>
+			<class name="Test04.TC003_PlaceOrderFunctionality"/>
+			<class name="Test04.TC004_ProductCategoryFunctions"/>
+			<class name="Test04.TC005_UiUxTests"/>
+			<class name="Test04.TC006_LogoutTest"/>
 		</classes>
-	</test> <!--
-	Test -->
-</suite> <!--
-Suite -->
+	</test>
+
+	<test name="Edge Tests" thread-count="5">
+		<parameter name="browser" value="edge"></parameter>
+		<parameter name="url" value="https://www.saucedemo.com/"></parameter>
+		
+		<classes>
+			<class name="Test04.TC001_ValidateLogin"/>
+			<class name="Test04.TC002_CartFunctionalityTest"/>
+			<class name="Test04.TC003_PlaceOrderFunctionality"/>
+			<class name="Test04.TC004_ProductCategoryFunctions"/>
+			<class name="Test04.TC005_UiUxTests"/>
+			<class name="Test04.TC006_LogoutTest"/>
+		</classes>
+	</test>
+
+</suite>

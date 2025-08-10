@@ -89,7 +89,7 @@ public class UtilsClass {
 
 		// Open the Workbook
 		XSSFWorkbook book = new XSSFWorkbook(
-				"C:\\Users\\hry98\\eclipse-workspace\\GuviMiniProject1_DemoShop\\src\\test\\resources\\TestDataJam\\GuviPR1_Demoshop.xlsx");
+				"C:\\Users\\hry98\\eclipse-workspace\\GuviMiniProject3_Swag Labs\\src\\test\\resources\\TestDataJam\\GuviPR3_SwagLabs.xlsx");
 
 		// Open the Sheet
 		XSSFSheet sheet = book.getSheet(ExcelsheetName);
@@ -145,7 +145,7 @@ public class UtilsClass {
 	public static String screenShot(String name) throws IOException {
 
 		String timestamp = new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
-		String path = "C:\\Users\\hry98\\eclipse-workspace\\GuviMiniCurse\\src\\test\\resources\\Snaps\\" + name
+		String path = "C:\\Users\\hry98\\eclipse-workspace\\GuviMiniProject3_Swag Labs\\src\\test\\resources\\Snaps\\" + name
 				+ timestamp + ".png";
 		File src = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
 		File dest = new File(path);
